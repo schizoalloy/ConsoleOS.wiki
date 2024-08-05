@@ -1,9 +1,15 @@
+---------------------------------------------------------------------------------
 Welcome to the ConsoleOS wiki!
+---------------------------------------------------------------------------------
 
+---------------------------------------------------------------------------------
 ConsoleOS is a lightweight operating system simulation designed to run in a console environment. The primary objective is to demonstrate the application of OOP principles in creating a modular and extensible system. This project showcases a structured approach to building software systems, emphasizing reusability, scalability, and maintainability.
+---------------------------------------------------------------------------------
 
-
+---------------------------------------------------------------------------------
 Features
+---------------------------------------------------------------------------------
+
 Boot Screen Animation
 o ConsoleOS begins with a welcoming boot screen animation,
 using ASCII art and timed delays to simulate an operating
@@ -51,14 +57,18 @@ the system is shutting down, enhancing the user experience.
 Object-Oriented Programming Concepts
 
 
-
+---------------------------------------------------------------------------------
 Classes and Objects
-o The project is structured around classes, each representing a
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+The project is structured around classes, each representing a
 different component or application within the system. For
 example, Application serves as a base class, with specialized
 applications such as EmailApp, Game, and MusicPlayer
 derived from it. Each class encapsulates data and methods
 relevant to its specific functionality.
+---------------------------------------------------------------------------------
 
 Inheritance
 o Inheritance is utilized to create a hierarchy of applications. The
@@ -94,6 +104,8 @@ underlying implementation details. For instance, the run()
 method in each application class abstracts the specific
 operations of that application, allowing users to start the
 application with a single method call.
+
+
 
 ---------------------------------------------------------------------------------
 
