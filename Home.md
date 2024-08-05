@@ -68,18 +68,18 @@ Object-Oriented Programming Concepts
 
 
 ---------------------------------------------------------------------------------
-
 Classes and Objects
-
 ---------------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------------
+
 The project is structured around classes, each representing a
 different component or application within the system. For
 example, Application serves as a base class, with specialized
 applications such as EmailApp, Game, and MusicPlayer
 derived from it. Each class encapsulates data and methods
 relevant to its specific functionality.
+
 ---------------------------------------------------------------------------------
 
 Inheritance
