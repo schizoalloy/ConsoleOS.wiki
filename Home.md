@@ -9,7 +9,9 @@ ConsoleOS is a lightweight operating system simulation designed to run in a cons
 ---------------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------------
+
 Features
+
 ---------------------------------------------------------------------------------
 
 Boot Screen Animation
@@ -66,7 +68,9 @@ Object-Oriented Programming Concepts
 
 
 ---------------------------------------------------------------------------------
+
 Classes and Objects
+
 ---------------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------------
@@ -120,7 +124,7 @@ application with a single method call.
 
 
 ---------------------------------------------------------------------------------
-
+*********************************************************************************
 ConsoleOS is a robust demonstration of object-oriented programming
 principles in a console-based environment. By implementing various
 features such as a boot screen, password protection, email application,
@@ -129,7 +133,7 @@ OOP concepts. The use of classes, inheritance, polymorphism,
 encapsulation, and abstraction enables the creation of a modular,
 extensible, and maintainable system. This project serves as an educational
 tool for understanding and applying OOP in real-world scenarios.
-
+*********************************************************************************
 ---------------------------------------------------------------------------------
 ConsoleOS (c) All rights reserved
 ---------------------------------------------------------------------------------
